@@ -148,7 +148,7 @@ Here are some useful extensions:
 
 - `pi-footer`: statusline extension for pi.
 - `pi-loadout`: adds a `/loadout` command for choosing which tools and skills are active in the current Pi session.
-- `pi-linter`: deterministic linter that renders findings above the input bar in pi.
+- `pi-context-view`: visualizes context usage.
 - `pi-mcp-adapter`: use MCP servers with Pi.
 - `pi-worktree-extension`: enable you to manage git worktree.
 - `@rizkiaprita/egm`: draft specs, review designs, and check implementation drift.
@@ -170,6 +170,7 @@ After installation, you may need to run `/reload` to activate the extensions.
 ```bash
 pi install npm:pi-footer
 pi install npm:pi-loadout
+pi install npm:pi-context-view
 pi install npm:pi-mcp-adapter
 pi install npm:pi-worktree-extension
 pi install npm:@rizkiaprita/egm
