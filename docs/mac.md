@@ -58,6 +58,7 @@ Install [Homebrew](https://brew.sh/):
 
 Here is the list of packages I usually use:
 
+- [Kiwix Reader](https://get.kiwix.org/fr/solutions/applications/kiwix-reader/)
 - [Git](https://git-scm.com/)
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 - [Bash Completion](https://github.com/scop/bash-completion)
@@ -94,6 +95,7 @@ Here is the list of packages I usually use:
 Here is how to install this packages using the terminal:
 
 ```bash
+brew install --cask kiwix
 brew install git
 brew install --cask docker-desktop
 brew install bash-completion@2
